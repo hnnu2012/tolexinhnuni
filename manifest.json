@@ -1,1 +1,1 @@
-{"name": "Sổ kho Tole xinh nuni", "short_name": "Tole xinh nuni", "start_url": "./", "display": "standalone", "background_color": "#f7efe4", "theme_color": "#f7efe4", "icons": [{"src": "icon.png", "sizes": "192x192", "type": "image/png", "purpose": "any"}]}
+{"name":"Sổ kho Tole xinh nuni","short_name":"Tole xinh nuni","start_url":"./","display":"standalone","background_color":"#f7efe4","theme_color":"#f7efe4","icons":[{"src":"apple-touch-icon.png?v=2","sizes":"180x180","type":"image/png"},{"src":"icon.png?v=2","sizes":"192x192","type":"image/png"}]}
